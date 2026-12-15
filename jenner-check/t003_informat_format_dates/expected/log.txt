@@ -1,0 +1,26 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          data medi;
+4          	input pid age jdate;
+5          informat jdate ddmmyy10.;
+6          format jdate ddmmyy10.;
+7          cards;
+10         ;
+11         run;
+
+NOTE: The data set WORK.MEDI has 2 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+12         proc print;
+13         run;
+
+NOTE: There were 2 observations read from the data set WORK.MEDI.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

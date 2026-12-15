@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_input_methods",
+  "source_file": "My_Lib_01/02_Input_methods.sas",
+  "source_blob_sha": "5fde64d03d0ab615f1c4ffccccca8a67ba8494b2",
+  "source_commit": "521f65baf169a7dfd754e7503b23aa3933eee477",
+  "notes": "List, named, column and formatted input in four DATA steps; script unmodified."
+}

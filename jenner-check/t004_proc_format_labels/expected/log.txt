@@ -1,0 +1,69 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          Data Employee;
+4          	Input empid name $ salary Dept $ Typ;
+5          	format name $upcase9.;
+6          datalines;
+15         ;
+16         RUN;
+
+NOTE: The data set WORK.EMPLOYEE has 8 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+17
+18         Proc print DATA = employee;
+19         run;
+
+NOTE: There were 8 observations read from the data set WORK.EMPLOYEE.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+20
+21         /*Character to Character*/
+22         Proc Format;
+23         Value $dep
+24         'IT' = 'Information Technology'
+25         "OPS" = "Operations"
+26         ;
+27         run;
+NOTE: Format $DEP has been output.
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+28
+29         /* Numeric to Character*/
+30         proc Format;
+31         Value Tp
+32         1 = "One Type"
+33         2 = "Two  Type"
+34         3 = "Three  Type"
+35         4 = "Four Type"
+36         5 = "Five Type"
+37         6 = "Six Type"
+38         ;
+39         run;
+NOTE: Format TP has been output.
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+40
+41         Proc print data = Employee;
+42         format Dept $dep. Typ Tp.;
+43         run;
+
+NOTE: There were 8 observations read from the data set WORK.EMPLOYEE.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

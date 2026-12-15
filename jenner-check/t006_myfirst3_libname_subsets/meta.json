@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_myfirst3_libname_subsets",
+  "source_file": "My_Lib_01/MyFirst3.sas",
+  "source_blob_sha": "9276babecb0afbca9e477dbce94dfb7a62c5fd37",
+  "source_commit": "521f65baf169a7dfd754e7503b23aa3933eee477",
+  "notes": "WHERE on a SET, KEEP= and OBS= dataset options; only the libname path D:\\Public\\SAS\\MyLibrary was changed to the current directory."
+}

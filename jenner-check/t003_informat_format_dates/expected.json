@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-15T06:38:52.179966Z",
+  "_captured_run_id": "r_64b6bd172e1043f9ac75fdf8f7db9b8c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: The data set WORK.MEDI has 2 observations and 3 variables.",
+    "NOTE: DATA statement used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

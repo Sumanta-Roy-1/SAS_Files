@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_informat_format_dates",
+  "source_file": "My_Lib_01/04_Informat_format.sas",
+  "source_blob_sha": "91c07fa3e785c5798ea6592c2fccb6500b03a138",
+  "source_commit": "521f65baf169a7dfd754e7503b23aa3933eee477",
+  "notes": "ddmmyy10. informat and format on jdate via cards; script unmodified."
+}
