@@ -1,0 +1,27 @@
+                                                   The Jenner System              06:38 Tuesday, December 15, 2026     1
+
+                                   Obs    empid    name         salary    Dept    Typ
+
+                                    1       1      RICK         623.30    IT       1
+                                    2       2      DAN          515.20    OPS      2
+                                    3       3      MIKE         611.50    IT       2
+                                    4       4      RYAN         729.10    HR       4
+                                    5       5      GARY         843.25    FIN      5
+                                    6       6      TUSAR        578.60    IT       6
+                                    7       7      PRANAB       632.80    OPS      3
+                                    8       8      RASMI        722.50    FIN      4
+
+
+                                                   The Jenner System              06:38 Tuesday, December 15, 2026     2
+
+                      Obs    empid    name         salary    Dept                              Typ
+
+                       1       1      RICK         623.30    Information Technology       One Type
+                       2       2      DAN          515.20    Operations                  Two  Type
+                       3       3      MIKE         611.50    Information Technology      Two  Type
+                       4       4      RYAN         729.10    HR                          Four Type
+                       5       5      GARY         843.25    FIN                         Five Type
+                       6       6      TUSAR        578.60    Information Technology       Six Type
+                       7       7      PRANAB       632.80    Operations                Three  Type
+                       8       8      RASMI        722.50    FIN                         Four Type
+

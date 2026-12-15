@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_practice_scores",
+  "source_file": "My_Lib_01/01_Practice.sas",
+  "source_blob_sha": "a09baf13b05a9c63a90808c56454e0cac58e7c70",
+  "source_commit": "521f65baf169a7dfd754e7503b23aa3933eee477",
+  "notes": "Two-row datalines dataset read with list input and printed; script unmodified."
+}

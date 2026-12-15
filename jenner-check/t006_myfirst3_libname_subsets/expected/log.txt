@@ -1,0 +1,73 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          libname mylib ".";
+NOTE: Libref MYLIB was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_78403ae89eb2448d97c925f9d00f9d9d
+4
+5          data mylib.work5;
+6          input id height weight gendr $ age;
+7          datalines;
+11         ;
+12
+
+NOTE: The data set MYLIB.WORK5 has 3 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+13         data temp1;
+14         set mylib.work5;
+15         avg=(height + weight)/2;
+16         where gendr = "F";
+17         run;
+
+NOTE: There were 2 observations read from the data set MYLIB.WORK5.
+      WHERE gendr='F';
+NOTE: The data set WORK.TEMP1 has 2 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+18
+19         data tempdata;
+20         infile datalines missover;
+21         input obs date $ Are Class Age;
+22         datalines;
+47         ;
+48
+
+NOTE: The data set WORK.TEMPDATA has 24 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+49         data temp2 (keep = age class);
+50         set tempdata;
+51         run;
+
+NOTE: There were 24 observations read from the data set WORK.TEMPDATA.
+NOTE: The data set WORK.TEMP2 has 24 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+52
+53         data temp3;
+54         set tempdata (obs=10);
+55         run;
+
+NOTE: There were 10 observations read from the data set WORK.TEMPDATA.
+NOTE: The data set WORK.TEMP3 has 10 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+56
+57

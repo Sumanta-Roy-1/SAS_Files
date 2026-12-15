@@ -1,0 +1,99 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /*
+4          different input methods available in SAS.
+5
+6          List Input Method
+7          Named Input Method
+8          Column Input Method
+9          Formatted Input Method */
+10
+11         /*list input*/
+12         DATA TEMP;
+13         INPUT EMPID ENAME $ DEPT $ ;
+14         DATALINES;
+20         ;
+
+NOTE: The data set WORK.TEMP has 5 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+21         PROC PRINT DATA = TEMP;
+22         RUN;
+
+NOTE: There were 5 observations read from the data set WORK.TEMP.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+23
+24         /* Named Input Method */
+25         DATA TEMP;
+26         INPUT EMPID= ENAME=$ DEPT=$;
+27         DATALINES;
+33         ;
+
+NOTE: The data set WORK.TEMP has 5 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+34         PROC PRINT DATA=TEMP;
+35         RUN;
+
+NOTE: There were 5 observations read from the data set WORK.TEMP.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+36
+37         /* Column Input Method */
+38         DATA TEMP;
+39         INPUT   EMPID 1-3 ENAME $ 4-12 DEPT $ 13-16;
+40         DATALINES;
+46         ;
+
+NOTE: The data set WORK.TEMP has 5 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+47         PROC PRINT DATA = TEMP;
+48         RUN;
+
+NOTE: There were 5 observations read from the data set WORK.TEMP.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+49
+50
+51         /* Formatted Input Method */
+52         DATA TEMP;
+53         INPUT   @1 EMPID $ @4 ENAME $ @13 DEPT $ ;
+54         DATALINES;
+60         ;
+
+NOTE: The data set WORK.TEMP has 5 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+61         PROC PRINT DATA = TEMP;
+62         RUN;
+
+NOTE: There were 5 observations read from the data set WORK.TEMP.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

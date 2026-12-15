@@ -1,0 +1,31 @@
+                                                   The Jenner System              06:38 Tuesday, December 15, 2026     1
+
+                                    Obs    Name       Sex    Age    Height    Weight
+
+                                      1    AMIR        M      13     61.2       95.0
+                                      2    BETHANY     F      14     63.8      105.0
+                                      3    CARLOS      M      12     58.5       88.0
+                                      4    DIANA       F      11     53.0       62.5
+                                      5    ETHAN       M      15     68.0      130.0
+                                      6    FIONA       F      13     60.5       92.0
+                                      7    GEORGE      M      14     65.5      115.0
+                                      8    HANNAH      F      12     57.0       78.0
+                                      9    IVAN        M      11     55.8       72.0
+                                     10    JULIA       F      15     64.0      108.0
+                                     11    KEVIN       M      16     70.5      145.0
+                                     12    LILY        F      14     62.0       97.5
+                                     13    MARCO       M      12     59.3       85.0
+                                     14    NADIA       F      13     61.8       93.0
+                                     15    OSCAR       M      15     67.2      128.0
+                                     16    PRIYA       F      12     55.5       75.0
+                                     17    QUINN       M      13     63.0      100.0
+                                     18    ROSA        F      11     52.5       58.0
+                                     19    SAMUEL      M      14     66.0      120.0
+
+
+                                                   The Jenner System              06:38 Tuesday, December 15, 2026     2
+
+                           Obs    string        string1              string2    string3
+
+                            1     a  b  c  d    9(09) 567-234-542     abcd      909 567234542
+

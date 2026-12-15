@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_string_functions",
+  "source_file": "My_Lib_01/08_Functions.sas",
+  "source_blob_sha": "0722b2872977e7757718550f2306b4db9083cc87",
+  "source_commit": "521f65baf169a7dfd754e7503b23aa3933eee477",
+  "notes": "UPCASE on sashelp.class and COMPRESS with and without modifiers; script unmodified."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_proc_format_labels",
+  "source_file": "My_Lib_01/05_PROC Format.sas",
+  "source_blob_sha": "36f05c59cca472f9532c1760b3ebe6a138266fa2",
+  "source_commit": "521f65baf169a7dfd754e7503b23aa3933eee477",
+  "notes": "Character and numeric PROC FORMAT value formats applied in PROC PRINT; script unmodified."
+}

@@ -1,0 +1,24 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          DATA games1;
+4          	input name $ Score1 Score2;
+5          	datalines;
+8          ;
+9
+
+NOTE: The data set WORK.GAMES1 has 2 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+10         proc print;
+11         run;
+
+NOTE: There were 2 observations read from the data set WORK.GAMES1.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
